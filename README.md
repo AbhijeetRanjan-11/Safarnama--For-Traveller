@@ -9,12 +9,17 @@ The overall approach combines visual storytelling, accessibility, and modern UI 
 Live Demo: https://tourmaline-biscuit-eb45e8.netlify.app/index.html
 
 Features
-🌐 Explore popular travel destinations
-📍 Destination cards with ratings, pricing, and availability
-🎯 Clean and responsive UI design
-⚡ Optimized layout for fast loading and smooth navigation
-🎥 Visual sections including highlights and travel inspiration
-📱 Mobile-friendly and responsive across devices
+🌐 Explore popular travel destinations.
+
+📍 Destination cards with ratings, pricing, and availability.
+
+🎯 Clean and responsive UI design.
+
+⚡ Optimized layout for fast loading and smooth navigation.
+
+🎥 Visual sections including highlights and travel inspiration.
+
+📱 Mobile-friendly and responsive across devices.
 
 🔹 Tech Stack
 HTML5 – Structure and semantic layout
@@ -38,7 +43,7 @@ project-root/
 🔹 Installation & Setup
 
 # Clone the repository
-
+https://github.com/AbhijeetRanjan-11/Safarnama--For-Traveller.git
 
 # Navigate to project folder
 cd travel-website
