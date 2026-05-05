@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact — Safarnama</title>
+    <meta name="description" content="Get in touch — I read every email." />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader"></header>
+
+    <section class="page-header">
+      <div class="page-header-bg" style="background-image: url('https://images.unsplash.com/photo-1507608616759-54f48f0af0ee?auto=format&fit=crop&w=1920&q=80');"></div>
+      <div class="page-header-overlay"></div>
+      <div class="container page-header-content">
+        <p class="eyebrow light">Say hello</p>
+        <h1>Get in Touch</h1>
+        <p>Question, idea, or collaboration? Send a message — I read every email.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <div class="contact-info prose">
+          <p class="eyebrow">Reach out</p>
+          <h2>Let's start a conversation.</h2>
+          <p>Whether you're planning a trip, have a question about a destination guide, or you're a brand looking to collaborate, I'd love to hear from you.</p>
+
+          <ul class="contact-list">
+            <li>
+              <span class="contact-label">Email</span>
+              <a href="mailto:hello@safarnama.example">hello@safarnama.example</a>
+            </li>
+            <li>
+              <span class="contact-label">Instagram</span>
+              <a href="#" target="_blank" rel="noopener">@safarnama</a>
+            </li>
+            <li>
+              <span class="contact-label">YouTube</span>
+              <a href="#" target="_blank" rel="noopener">Safarnama</a>
+            </li>
+            <li>
+              <span class="contact-label">Based in</span>
+              <span>Currently: Bihar, India</span>
+            </li>
+          </ul>
+        </div>
+
+        <form class="contact-form" id="contactForm" novalidate>
+          <div class="form-row">
+            <label for="cName">Name</label>
+            <input type="text" id="cName" name="name" required placeholder="Your name" />
+          </div>
+          <div class="form-row">
+            <label for="cEmail">Email</label>
+            <input type="email" id="cEmail" name="email" required placeholder="you@example.com" />
+          </div>
+          <div class="form-row">
+            <label for="cSubject">Subject</label>
+            <input type="text" id="cSubject" name="subject" required placeholder="What's this about?" />
+          </div>
+          <div class="form-row">
+            <label for="cMessage">Message</label>
+            <textarea id="cMessage" name="message" rows="6" required placeholder="Tell me a bit more…"></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Send Message</button>
+          <p class="form-status" id="contactStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="siteFooter"></footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>

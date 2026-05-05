@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>World Map — Safarnama</title>
+    <meta name="description" content="An interactive world map. Click any country to see its details, then zoom in to find hotels, hostels, restaurants, 7-Eleven stores, and tourist attractions." />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader"></header>
+
+    <!-- Editorial page header -->
+    <section class="page-header wm-hero">
+      <div class="container wm-hero-inner">
+        <p class="eyebrow">— Plan visually</p>
+        <h1>The <em>Atlas</em>.</h1>
+        <p class="page-sub">Click any country. We instantly drop you into its capital and reveal every nearby <strong>hotel</strong>, <strong>hostel</strong>, <strong>restaurant</strong> and <strong>tourist attraction</strong>. No setup. No clicks.</p>
+        <div class="wm-hero-meta">
+          <span><strong>250+</strong> countries</span>
+          <span><strong>4</strong> live POI layers</span>
+          <span><strong>OpenStreetMap</strong> data</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Map + side panel -->
+    <section class="section world-map-section">
+      <div class="container world-map-layout">
+
+        <aside class="world-map-controls" id="worldMapControls">
+          <div class="wm-card wm-card-filters">
+            <h3>Filter places</h3>
+            <p class="wm-help">All four layers load automatically when you pick a country. Toggle a chip to hide a layer.</p>
+            <div class="wm-chip-row" id="wmChipRow">
+              <button type="button" class="wm-chip is-active" data-poi="hotel"><span class="wm-dot" style="background:#3b82f6;"></span> Hotels <span class="wm-chip-count" data-count="hotel">0</span></button>
+              <button type="button" class="wm-chip is-active" data-poi="hostel"><span class="wm-dot" style="background:#8b5cf6;"></span> Hostels <span class="wm-chip-count" data-count="hostel">0</span></button>
+              <button type="button" class="wm-chip is-active" data-poi="restaurant"><span class="wm-dot" style="background:#ef4444;"></span> Restaurants <span class="wm-chip-count" data-count="restaurant">0</span></button>
+              <button type="button" class="wm-chip is-active" data-poi="attraction"><span class="wm-dot" style="background:#f59e0b;"></span> Attractions <span class="wm-chip-count" data-count="attraction">0</span></button>
+            </div>
+            <div class="wm-search-wrap">
+              <input type="search" id="wmSearch" class="wm-search" placeholder="🔍 Filter by name…" aria-label="Filter places by name" />
+            </div>
+            <div class="wm-action-row">
+              <button class="btn btn-outline wm-load-btn" id="wmLoadPois" type="button">↻ Reload in view</button>
+              <button class="btn btn-ghost wm-reset-btn" id="wmReset" type="button">↺ Reset</button>
+            </div>
+            <div class="wm-status" id="wmStatus" aria-live="polite"></div>
+          </div>
+
+          <div class="wm-card">
+            <h3>Selected country</h3>
+            <div class="wm-city-picker">
+              <label for="wmCitySelect" class="wm-city-label">Jump to a city</label>
+              <select id="wmCitySelect" class="wm-city-select" disabled>
+                <option>Click a country first…</option>
+              </select>
+            </div>
+            <div id="wmCountryPanel" class="wm-country-panel">
+              <p class="wm-help">Click a country on the map to see capital, region, population, currencies, languages, and a link to its destination guide if we have one.</p>
+            </div>
+          </div>
+
+          <div class="wm-card wm-card-results">
+            <div class="wm-results-head">
+              <h3>Results</h3>
+              <span class="wm-results-count" id="wmResultsCount">0</span>
+            </div>
+            <p class="wm-help">Pick a country &amp; city, toggle filter chips above, then type a name to refine. All matches with photos appear here.</p>
+            <div class="wm-results-list" id="wmResultsList" aria-live="polite">
+              <p class="wm-results-empty">No results yet — pick a country to start.</p>
+            </div>
+          </div>
+        </aside>
+
+        <div class="world-map-wrap">
+          <div class="wm-loading-bar" id="wmLoadingBar"></div>
+          <div id="worldMap" class="world-map"></div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="siteFooter"></footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/world-map.js"></script>
+  </body>
+</html>

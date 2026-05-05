@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blog — Safarnama</title>
+    <meta name="description" content="Travel stories, guides and tips from around the world." />
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader"></header>
+
+    <section class="page-header">
+      <div class="page-header-bg" style="background-image: url('https://images.unsplash.com/photo-1499336315816-097655dcfbda?auto=format&fit=crop&w=1920&q=80');"></div>
+      <div class="page-header-overlay"></div>
+      <div class="container page-header-content">
+        <p class="eyebrow light">Stories from the road</p>
+        <h1>Travel Blog</h1>
+        <p>Practical guides, photo essays, and honest stories — all from personal travel.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar">
+          <div class="filter-search">
+            <input type="search" id="blogSearch" placeholder="Search posts…" />
+          </div>
+          <div class="filter-tags" id="blogFilters"></div>
+        </div>
+
+        <div class="post-grid post-grid-large" id="allPosts"></div>
+        <p class="empty-state" id="blogEmpty" style="display:none;">No posts match your search.</p>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="siteFooter"></footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        TravelSite.renderBlogPage();
+      });
+    </script>
+  </body>
+</html>

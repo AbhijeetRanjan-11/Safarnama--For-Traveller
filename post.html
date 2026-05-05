@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Loading… — Safarnama</title>
+    <link rel="icon" type="image/svg+xml" href="images/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+    <!-- Leaflet (interactive map for roadways, railways and tourist places) -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+          integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+          crossorigin="" />
+
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="siteHeader"></header>
+
+    <article id="postArticle"></article>
+
+    <!-- Map + tourist places (only rendered for destinations) -->
+    <section class="section section-map" id="destMapSection" style="display:none;">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Get your bearings</p>
+          <h2 id="destMapTitle">Map &amp; Routes</h2>
+          <p class="section-sub">Roadways, railways and the top tourist spots — all in one place.</p>
+        </div>
+
+        <div id="destinationMap" class="destination-map" role="region" aria-label="Destination map"></div>
+
+        <ul class="map-legend" aria-label="Map legend">
+          <li><span class="legend-swatch swatch-road"></span> Roadways</li>
+          <li><span class="legend-swatch swatch-rail"></span> Railways</li>
+          <li><span class="legend-swatch swatch-city"></span> Cities</li>
+          <li><span class="legend-swatch swatch-place"></span> Tourist places</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-tourist-places" id="touristPlacesSection" style="display:none;">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">What to see</p>
+          <h2 id="touristPlacesTitle">Top Tourist Places</h2>
+          <p class="section-sub">Hand-picked sights worth building your trip around.</p>
+        </div>
+        <div class="tourist-places-grid" id="touristPlacesGrid"></div>
+      </div>
+    </section>
+
+    <section class="section section-related">
+      <div class="container">
+        <h2 class="related-title">You might also like</h2>
+        <div class="post-grid" id="relatedPosts"></div>
+      </div>
+    </section>
+
+    <footer class="site-footer" id="siteFooter"></footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+            integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+            crossorigin=""></script>
+    <script src="js/data.js"></script>
+    <script src="js/main.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        TravelSite.renderPostPage();
+      });
+    </script>
+  </body>
+</html>
