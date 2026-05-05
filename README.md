@@ -6,6 +6,8 @@ Built as a frontend-focused project, the page emphasizes structured layout, intu
 
 The overall approach combines visual storytelling, accessibility, and modern UI practices, making the application both user-friendly and developer-friendly. It demonstrates a clear focus on simplifying travel planning while maintaining a scalable and maintainable frontend architecture.
 
+Live Demo: https://tourmaline-biscuit-eb45e8.netlify.app/index.html
+
 Features
 🌐 Explore popular travel destinations
 📍 Destination cards with ratings, pricing, and availability
@@ -36,7 +38,7 @@ project-root/
 🔹 Installation & Setup
 
 # Clone the repository
-git clone https://github.com/your-username/travel-website.git
+
 
 # Navigate to project folder
 cd travel-website
